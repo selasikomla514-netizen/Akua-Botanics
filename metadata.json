@@ -1,0 +1,6 @@
+{
+  "name": "Akua Botanics — Natural Skincare & Haircare Catalogue",
+  "description": "Ghanaian natural skincare and haircare product catalogue by Akua Botanics with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
